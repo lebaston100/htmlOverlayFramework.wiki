@@ -1,5 +1,0 @@
--Install Python 3
--Install https://github.com/dpallot/simple-websocket-server.git
--Start Server
--Create Animations
--Use it

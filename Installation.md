@@ -17,6 +17,7 @@ sudo apt-get install python3 python3-pip
 * Download and unzip [the server](https://github.com/dpallot/simple-websocket-server/archive/master.zip)
 * Open a command prompt in the unziped folder where the file "setup.py" is located
 * Type "python setup.py install" and press Enter
+
 ## 2.2 Linux
 * Open a terminal
 * Install git: `sudo apt-get install git`

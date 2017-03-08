@@ -5,6 +5,7 @@
 - A CMD window should appeare with a blinking cursor
 
 - Minimize the window. If you want to see the messages beeing sent and the clients connecting just leave it open.
+
 ## Linux
 - Open your terminal and cd into the "Server" directory
 

@@ -14,14 +14,3 @@
 - The server should now be running
 
 - If you want it running in the background instead, use screen(screen -dm python3 server.py).
-
-# Creating animation pages
--Todo
-# Creating controll pages
--Todo
-
-- Start Server
-
-- Create Animations
-
-- Use it

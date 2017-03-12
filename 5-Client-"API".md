@@ -30,12 +30,12 @@ Hides the selected object
 
 `playMedia(id);`
 
-Starts playback of <audio> and <video> tags
-* **id**: The id of the <audio> or <video> object
+Starts playback of `<audio>` and `<video>` tags
+* **id**: The id of the `<audio>` or `<video>` object
 
 ***
 
 `pauseMedia(id);`
 
-Pauses playback of <audio> and <video> tags
-* **id**: The id of the <audio> or <video> object
+Pauses playback of `<audio>` and `<video>` tags
+* **id**: The id of the `<audio>` or `<video>` object

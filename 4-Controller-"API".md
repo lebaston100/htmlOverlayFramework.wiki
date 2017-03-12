@@ -1,25 +1,25 @@
-sendCommand(command, content);
+`sendCommand(command, content);`
 * **command**: Any 4-digit content, numbers preferred.
 * **content**: The content to send.
 
 ***
 
-changeElementContent(id, newContent);
+`changeElementContent(id, newContent);`
 * **id**: The id of the element to change
 * **newContent**: The new content to change to
 
 ***
 
-showContent(id);
+`showContent(id);`
 
 ***
 
-hideContent(id);
+`hideContent(id);`
 
 ***
 
-playMedia(id);
+`playMedia(id);`
 
 ***
 
-pauseMedia(id);
+`pauseMedia(id);`

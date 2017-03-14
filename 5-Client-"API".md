@@ -49,3 +49,13 @@ Starts playback of `<audio>` and `<video>` tags
 
 Pauses playback of `<audio>` and `<video>` tags
 * **id**: The id of the `<audio>` or `<video>` object
+
+***
+
+`setMediaVolume(id, volume);`
+
+Sets the playback volume of `<audio>` and `<video>` tags
+* **id**: The id of the `<audio>` or `<video>` object
+* **volume**: The volume to set to. Range from 0-100
+
+[Example](https://github.com/lebaston100/htmlOverlayFramework/blob/master/Example/Example4/Client/client.html#L24)

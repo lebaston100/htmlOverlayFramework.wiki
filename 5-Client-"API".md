@@ -1,3 +1,5 @@
+## The client api enables you to easily receive the messages sent by the controller. They are available on the client side through client.js
+
 `sendCommand(command, content);`
 
 Sends a command to all connected controller and clients(e.g. feedback from the client to the controller)

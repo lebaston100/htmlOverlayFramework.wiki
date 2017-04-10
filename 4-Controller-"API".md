@@ -1,3 +1,5 @@
+## The controller enables you to easily communicate with all the clients. They are available on the controller side through communicator.js
+
 `sendCommand(command, content);`
 
 Sends a command to all connected controller and clients

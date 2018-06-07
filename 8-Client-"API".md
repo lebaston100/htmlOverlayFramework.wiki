@@ -3,8 +3,8 @@
 `sendCommand(command, content);`
 
 Sends a command to all connected controller and clients(e.g. feedback from the client to the controller)
-* **command**: Any 4-digit content, numbers preferred.
-* **content**: The content to send.
+* **command**: Something to seperate your request. (Text or json object/array)
+* **content**: The content to send. (Text or json object/array)
 
 Example see Controller API Wiki page
 

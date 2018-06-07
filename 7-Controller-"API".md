@@ -3,8 +3,8 @@
 `sendCommand(command, content);`
 
 Sends a command to all connected controller and clients
-* **command**: Any 4-digit content, numbers preferred.
-* **content**: The content to send.
+* **command**: Something to seperate your request. (Text or json object/array)
+* **content**: The content to send. (Text or json object/array)
 
 [Example](https://github.com/lebaston100/htmlOverlayFramework/blob/master/Example/Example3/Controller/controller.html#L22)
 
